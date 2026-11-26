@@ -50,11 +50,16 @@ security, Europe, and Africa — six stories, six angles.
 
 ## Checks passed
 
+- Fact check 13/13: every poster headline and figure matches the
+  verified-facts file (Macy's first postponement, Bangkok 7+ injured,
+  Bogor 13 dead / 13 trapped, Kim tactical nukes, EU €45bn loan,
+  Ebola 12,021 cases); no story reused from news-image-20261125.
 - 300 px downscale legibility: the date is the most prominent element; the
   hero caption, headlines, region tags and summaries stay readable; no
   garbled text.
 - PNG integrity: signature OK, every chunk CRC valid, IEND present, decodes
   fully, 617,376 B ≤ 1 MiB.
-- `main.ts` run twice: byte-identical output, matching the repo `entry.png`.
+- `main.ts` run twice: byte-identical output (md5
+  9eaf68c347373748118be9b83f0ca23f), matching the repo `entry.png`.
 
 Sources: Reuters, AP — 26 November 2026.
